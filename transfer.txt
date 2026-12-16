@@ -1,0 +1,2 @@
+BTC 160 | units 0.7500 | short equity before 40.00 | after deposit 80.00
+BTC 210 | units 0.5625 | short equity before 42.50 | after deposit 81.88

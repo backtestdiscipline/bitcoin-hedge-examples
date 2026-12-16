@@ -1,0 +1,2 @@
+Deviation 24.96 bp, cost threshold 33.00 bp, enter False
+Deviation 44.84 bp, cost threshold 33.00 bp, enter True

@@ -1,0 +1,15 @@
+Bitcoin hedge examples — Backtest Discipline
+https://backtestdiscipline.com/
+
+Original Python code is licensed under Apache License 2.0. Original prose and
+illustrative outputs are licensed under CC BY-NC-SA 4.0 to the extent of the
+author’s rights: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Background reading, not input data:
+- GMX collateral and liquidations: https://docs.gmx.io/docs/trading/liquidations/
+- Hyperliquid fees: https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees
+- He, Manela, Ross and von Wachter, Fundamentals of Perpetual Futures:
+  https://arxiv.org/abs/2212.06888
+
+No third-party data or text from those sources is distributed. Their terms
+remain their own. Examples are not implementations of a venue’s contracts.
